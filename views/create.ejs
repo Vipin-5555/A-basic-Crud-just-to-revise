@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="bg-gray-900 w-full h-screen flex items-center justify-center">
+        <div class="bg-blue-300 w-1/4 h-1/2 ">
+            <form action="http://localhost:3000/createUser" method="post">
+                <input class="border-2 mx-20 my-5 bg-gray-300"  type="number" name="no" placeholder="Enter the S.no." required>
+                <input  class="border-2 mx-20 my-5 bg-gray-300"  type="text" name="name" placeholder="Enter Name" required>
+                <input  class="border-2 mx-20 my-5 bg-gray-300"  type="text" name="gender" placeholder="Gender" required>
+                <button class="border-2 mx-20 my-5 bg-green-300"   type="submit">Add User</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
